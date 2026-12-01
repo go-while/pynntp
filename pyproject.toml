@@ -39,7 +39,7 @@ include = [
 coverage = "*"
 mypy = "^1.11.2"
 pytest = ">=8.3.2"
-ruff = ">=0.6.9"
+ruff = ">=0.17.6"
 sphinx-pyproject = "*"
 
 [tool.poetry.group.docs]
